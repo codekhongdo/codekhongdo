@@ -45,17 +45,17 @@ Hardware & Robotics
 🎮 Game Development
 
 Project| Description
-"Battleship Game" (https://github.com/codekhongdo/Battleship-game)| A Battleship game project.
+"Battleship Game" (https://github.com/codekhongdo/Battleship-game) | A Battleship game project.
 Dino Game| A simple Dino game project.
 
 🔧 Tools & Utilities
 
 Project| Description
-"ToolBank" (https://github.com/codekhongdo/tool_bank)| A collection of useful tools and utilities.
+"ToolBank" (https://github.com/codekhongdo/tool_bank) | A collection of useful tools and utilities.
 
 🤖 Hardware & Robotics
 
 Project| Description
-"Robot Sumo" (https://github.com/25112006-a11y/robot-sumo)| A hardware robotics project focused on building and programming a Sumo Robot.
+"Robot Sumo" (https://github.com/25112006-a11y/robot-sumo) | A hardware robotics project focused on building and programming a Sumo Robot.
 
 ---
