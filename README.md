@@ -20,7 +20,7 @@ I'm passionate about software development, problem-solving, and building practic
 Programming & Web Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,fastapi" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,fastapi,adurino uno" />
 </p>- Python
 - HTML & CSS
 - FastAPI
