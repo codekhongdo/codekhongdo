@@ -24,6 +24,7 @@ Programming & Web Development
 </p>- Python
 - HTML & CSS
 - FastAPI
+- arduino
 - Assembly Language
 
 Computer Science
